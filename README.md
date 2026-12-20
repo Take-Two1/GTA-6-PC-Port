@@ -1,4 +1,4 @@
-# Grand Theft Auto VI – Next-Generation Open-World Action Adventure
+# Grand Theft Auto VI PC-PORT
 
 <div align="center">
 <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Grand_Theft_Auto_VI_logo.svg/1280px-Grand_Theft_Auto_VI_logo.svg.png?utm_source=fr.wikipedia.org&utm_campaign=index&utm_content=thumbnail" width="320" alt="Grand Theft Auto VI Logo"/>
@@ -11,7 +11,7 @@
 <img src="https://i.ibb.co/j9rKM20b/button.png" width="360" alt="Download GTA 6 for Windows"/>
 </a>
 
-**Password:** `gitnova`
+**Password:** `123`
 </div>
 
 ---
