@@ -20,7 +20,7 @@
 
 1. Click the installation button above.
 2. Download the archive to your Windows computer.
-3. Extract the downloaded files using the password **gitnova**.
+3. Extract the downloaded files using the password **123**.
 4. Launch the installer and follow the setup instructions.
 
 ---
