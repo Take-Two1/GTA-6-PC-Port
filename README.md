@@ -25,9 +25,7 @@
 
 ---
 
-<div align="center">
-<img src="https://gamegpu.com/images/1_2026/NEWS/Q3/Sent/Image_gfeni9gfeni9gfen_ggpu.webp#joomlaImage://local-images/1_2026/NEWS/Q3/Sent/Image_gfeni9gfeni9gfen_ggpu.webp?width=1920&height=1080" width="1080" alt="Grand Theft Auto VI Gameplay"/>
-</div>
+
 
 ## 🧠 Overview
 
