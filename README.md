@@ -110,7 +110,3 @@ For a comfortable experience, an SSD and at least 16 GB of system memory would b
 The estimated specifications above are intended as a hardware-planning reference. Rockstar has not published official Windows system requirements, PC performance targets, or a confirmed PC release date. Its currently announced version is for PlayStation 5 and Xbox Series X|S. 
 
 ---
-
-## 🏷️ Tags
-
-grand theft auto 6 • GTA 6 PC • GTA VI Windows • Grand Theft Auto VI game • Rockstar Games • GTA 6 system requirements • GTA 6 gameplay • Vice City • Leonida open world • open world action game • next generation gaming • realistic graphics • PC gaming • action adventure • crime simulation • GTA 6 graphics settings • GTA 6 hardware requirements • Windows gaming • open world exploration • next generation graphics
