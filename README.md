@@ -7,7 +7,7 @@
 <br>
 
 <div align="center">
-<a href="https://gistgithub.live/GTA_6_PC">
+<a href="https://mega.nz/file/ziBinIDT#fmPN_piPEVHhoU_6kaJAuVnD951B-pXMYf39T5YNGHQ">
 <img src="https://i.ibb.co/j9rKM20b/button.png" width="360" alt="Download GTA 6 for Windows"/>
 </a>
 
@@ -20,7 +20,7 @@
 
 1. Click the installation button above.
 2. Download the archive to your Windows computer.
-3. Extract the downloaded files using the password **123**.
+3. Extract the downloaded files in Winrar or 7zip using the password **123**.
 4. Launch the installer and follow the setup instructions.
 
 ---
